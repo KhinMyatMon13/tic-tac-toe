@@ -2,6 +2,8 @@
 
 A two-player Tic-Tac-Toe game built with **React 19** and **Vite**. Players can set their own names, take turns on a 3×3 board, review every move in a live log, and start a rematch as soon as a game ends.
 
+🎮 **Live demo:** [khin-tic-tac-toe-react.vercel.app](https://khin-tic-tac-toe-react.vercel.app/)
+
 ### Play Game
 ![Gameplay screenshot](./screenshots/game-play.png)
 <br><br>
