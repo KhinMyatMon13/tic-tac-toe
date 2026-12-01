@@ -2,11 +2,12 @@
 
 A two-player Tic-Tac-Toe game built with **React 19** and **Vite**. Players can set their own names, take turns on a 3×3 board, review every move in a live log, and start a rematch as soon as a game ends.
 
-| Gameplay | Game over |
-| --- | --- |
-| ![Gameplay screenshot](./screenshots/game-play.png) | ![Game over screenshot](./screenshots/game-over.png) |
+### Play Game
+![Gameplay screenshot](./screenshots/game-play.png)
+<br><br>
 
-> Save your two screenshots in a `screenshots/` folder as `game-play.png` and `game-over.png`, or update the paths above.
+### Game Over
+![Game over screenshot](./screenshots/game-over.png)
 
 ## Features
 
@@ -101,7 +102,6 @@ src/
 - [ ] Highlight the winning line
 - [ ] Play against the computer
 - [ ] Mobile-friendly layout
-- [ ] Deploy to GitHub Pages, Netlify, or Vercel
 
 ## License
 
@@ -109,4 +109,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Built by **<Your Name>**. Feel free to open an issue or connect on [LinkedIn](https://www.linkedin.com/in/<your-handle>).
+Built by **Khin Myat Mon**. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/khin-myat-mon).
