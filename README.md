@@ -102,7 +102,6 @@ src/
 - [ ] Highlight the winning line
 - [ ] Play against the computer
 - [ ] Mobile-friendly layout
-- [ ] Deploy to GitHub Pages, Netlify, or Vercel
 
 ## License
 
